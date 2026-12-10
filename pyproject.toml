@@ -1,0 +1,30 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "fibkit"
+version = "0.1.0"
+description = "A tiny library for generating Fibonacci numbers."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [{ name = "Trevor Rosen" }]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "https://github.com/trevrosen/gh-secure-demo"
+Issues = "https://github.com/trevrosen/gh-secure-demo/issues"
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/fibkit"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
